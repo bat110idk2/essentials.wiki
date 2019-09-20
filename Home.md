@@ -1,1 +1,1 @@
-Welcome to the essentials wiki!1
+Welcome to the essentials wiki!
